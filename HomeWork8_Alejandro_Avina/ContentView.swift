@@ -34,6 +34,8 @@ struct musicDetail: View{
                     HStack{
                         Text(item.name)
                         Image(item.thumbnailImage)
+                            .resizable()
+                            .frame(height:100)
                     }}
             }){
                 Text(section.name)
