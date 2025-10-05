@@ -1,0 +1,36 @@
+
+[
+    {
+        "id": "EF1CC5BB-4785-4D8E-AB98-5FA4E00B6A66",
+        "name": "Genre",
+        "items": [
+            {
+                "id": "EDCD038C-036F-4C40-826F-61C88CD84DDD",
+                "name": "Rock",
+                "photoCredit": "N/A",
+                "price": 6,
+                "restrictions": ["N/A"],
+                "description": "A genre characterized by a strong rhythm, electric guitars, and energetic vocals."
+            },
+            {
+                "id": "EDCD038C-036F-4C40-826F-61C88CD84DDC",
+                "name": "Jazz",
+                "photoCredit": "N/A",
+                "price": 6,
+                "restrictions": ["N/A"],
+                "description":  "A genre known for improvisation, swing rhythms, and complex chords."
+            },
+            {
+                "id": "EDCD038C-036F-4C40-826F-61C88CD84DDE",
+                "name": "Classical",
+                "photoCredit": "N/A",
+                "price": 6,
+                "restrictions": ["N/A"],
+                "description": "A genre of music with orchestral compositions and rich harmonies, spanning centuries."
+            }
+            
+        ]
+    }
+    
+   
+]
