@@ -4,6 +4,12 @@
 //
 //  Created by Alejandro Avina on 10/5/25.
 //
+//Assignment #8
+//Explain which modification you made to the original app
+// Added music list item and three genres with three different pictures
+// created a music.json file as well
+//Alejandro Avina
+//Oct-5-2025
 
 import SwiftUI
 
